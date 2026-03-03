@@ -1,0 +1,19 @@
+name: langchain-ai
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - fastapi
+  - uvicorn
+  - python-dotenv
+  - pypdf
+  - pydantic
+  - pip:
+      - langchain
+      - langchain-community
+      - langchain-ollama
+      - langchain-text-splitters
+      - sentence-transformers
+      - faiss-cpu

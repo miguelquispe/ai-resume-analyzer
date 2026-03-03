@@ -1,0 +1,1 @@
+export { CVAnalyzer } from "./CVAnalyzer";

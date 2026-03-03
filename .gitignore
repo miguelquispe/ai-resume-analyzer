@@ -1,0 +1,23 @@
+# Conda
+.conda/
+env/
+venv/
+anaconda-project-lock.yml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node / Frontend
+node_modules/
+dist/
+
+# Local Data (RAG)
+chroma_db/
+.env
+
+# Base files
+old/
+
+.agents
+.claude
